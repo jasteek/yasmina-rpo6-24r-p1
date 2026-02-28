@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Вход - QAZNEWS{% endblock %}
+
+{% block layout_class %}container-single{% endblock %}
+{% block sidebar %}{% endblock %}
+
+{% block content %}
+<div class="auth-card">
+    <h2 class="section-title" style="text-align: center;">Вход в аккаунт</h2>
+    {% if form.errors %}
+    <div class="text-muted" style="margin-bottom: 1rem; color: #dc3545;">
+        <p>Неверное имя пользователя или пароль.</p>
+    </div>
+    {% endif %}
+    <form method="post" class="auth-form">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="id_username">Имя пользователя</label>
+            {{ form.username }}
+        </div>
+        <div class="form-group">
+            <label for="id_password">Пароль</label>
+            {{ form.password }}
+        </div>
+        <button type="submit" class="btn btn--primary w-100">Войти</button>
+        <input type="hidden" name="next" value="{{ next|default:'/' }}">
+    </form>
+    <p style="text-align: center; margin-top: 1.5rem;">
+        Нет аккаунта? <a href="{% url 'register' %}{% if next %}?next={{ next }}{% endif %}">Зарегистрироваться</a>
+    </p>
+</div>
+{% endblock %}

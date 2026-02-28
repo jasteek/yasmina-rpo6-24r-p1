@@ -1,0 +1,140 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ post.title }} - QAZNEWS{% endblock %}
+
+{% block content %}
+<article>
+    <div class="article-header">
+        <h1 class="article-title">{{ post.title }}</h1>
+        <div class="article-meta">
+            <span class="article-category">{{ post.category.name }}</span>
+            <span>Опубликовано: {{ post.created_at|date:"d M Y, H:i" }} | Просмотры: {{ post.views }}</span>
+            {% if request.user.is_staff %}
+            <div style="margin-top: 15px; display: flex; gap: 10px;">
+                <a href="{% url 'post-update' post.pk %}" class="btn btn--ghost btn--sm">✏️ Редактировать</a>
+                <a href="{% url 'post-delete' post.pk %}" class="btn btn--danger btn--sm">🗑 Удалить</a>
+            </div>
+            {% endif %}
+        </div>
+
+        {% load static %}
+        {% if post.image %}
+        <img class="article-hero" src="{{ post.image.url }}" alt="{{ post.title }}">
+        {% else %}
+        <img class="article-hero" src="{% static 'no-image.svg' %}" alt="{{ post.title }}">
+        {% endif %}
+    </div>
+
+    <div class="article-body">
+        {{ post.content|safe }}
+    </div>
+
+    <div class="share-box">
+        <h4>Поделиться статьей:</h4>
+        <div class="share-buttons">
+            <a href="https://t.me/share/url?url={{ request.build_absolute_uri }}&text={{ post.title }}" target="_blank"
+                class="share-btn tg">Telegram</a>
+            <a href="https://api.whatsapp.com/send?text={{ post.title }} {{ request.build_absolute_uri }}"
+                target="_blank" class="share-btn wa">WhatsApp</a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u={{ request.build_absolute_uri }}" target="_blank"
+                class="share-btn fb">Facebook</a>
+            <a href="https://twitter.com/intent/tweet?text={{ post.title }}&url={{ request.build_absolute_uri }}"
+                target="_blank" class="share-btn tw">Twitter</a>
+        </div>
+    </div>
+</article>
+
+{% if similar_news %}
+<section class="read-next-section">
+    <h2 class="section-title">Читайте далее</h2>
+    <div class="post-grid">
+        {% for similar in similar_news %}
+        <a href="{% url 'read-news' similar.pk %}" class="post-card">
+            {% load static %}
+            {% if similar.image %}
+            <img class="post-image" src="{{ similar.image.url }}" alt="{{ similar.title }}">
+            {% else %}
+            <img class="post-image" src="{% static 'no-image.svg' %}"
+                alt="{{ similar.title }}">
+            {% endif %}
+            <div class="post-content">
+                <h3 class="post-title post-title--sm">{{ similar.title|truncatechars:50 }}</h3>
+                <div class="post-meta">
+                    <span>⏳ {{ similar.created_at|date:"d M" }}</span>
+                </div>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+<section class="comments-section">
+    <h2 class="section-title">Комментарии ({{ comments.count }})</h2>
+
+    {% if request.user.is_authenticated %}
+    <div class="thread-compose">
+        <div class="thread-compose__avatar">{{ request.user.username|first|upper }}</div>
+        <form method="post" class="thread-compose__form">
+            {% csrf_token %}
+            <textarea name="text" class="thread-compose__input" placeholder="Написать комментарий..." rows="1"
+                required></textarea>
+            <button type="submit" class="thread-compose__send" aria-label="Отправить">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </form>
+    </div>
+    {% else %}
+    <div class="community-cta">
+        <div class="community-cta__icon">💬</div>
+        <h3 class="community-cta__title">Присоединяйтесь к обсуждению</h3>
+        <p class="community-cta__text">Войдите или зарегистрируйтесь, чтобы оставить комментарий</p>
+        <div class="community-cta__actions">
+            <a href="{% url 'login' %}?next={{ request.path }}" class="btn btn--accent">Войти</a>
+            <a href="{% url 'register' %}?next={{ request.path }}" class="btn btn--ghost">Создать аккаунт</a>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="thread-list">
+        {% for comment in comments %}
+        <div class="thread-item">
+            <div class="thread-item__left">
+                <div class="thread-avatar">{{ comment.author_name|first|upper }}</div>
+                {% if not forloop.last %}
+                <div class="thread-line"></div>
+                {% endif %}
+            </div>
+            <div class="thread-item__body">
+                <div class="thread-item__header">
+                    <span class="thread-item__name">{{ comment.author_name }}</span>
+                    <span class="thread-item__time">{{ comment.created_at|timesince }} назад</span>
+                    {% if request.user.is_authenticated and comment.user == request.user or request.user.is_staff and request.user.is_authenticated %}
+                    <form method="post" action="{% url 'delete-comment' comment.pk %}" class="thread-item__delete-form">
+                        {% csrf_token %}
+                        <button type="submit" class="thread-item__delete" title="Удалить"
+                            onclick="return confirm('Удалить комментарий?')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="3 6 5 6 21 6"></polyline>
+                                <path
+                                    d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2">
+                                </path>
+                            </svg>
+                        </button>
+                    </form>
+                    {% endif %}
+                </div>
+                <p class="thread-item__text">{{ comment.text }}</p>
+            </div>
+        </div>
+        {% empty %}
+        <p class="text-muted" style="text-align:center; padding: 2rem 0;">Пока нет комментариев. Будьте первыми!</p>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

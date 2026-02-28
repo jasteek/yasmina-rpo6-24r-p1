@@ -1,0 +1,129 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="QAZNEWS — свежие новости Казахстана. Политика, спорт, бизнес, культура и технологии.">
+    <title>{% block title %}QAZNEWS - Свежие новости Казахстана{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'style.css' %}?v=15">
+</head>
+
+<body>
+
+    <header>
+        <!-- Top bar: logo + user actions -->
+        <div class="header-top">
+            <div class="header-top__inner">
+                <div class="logo">
+                    <a href="{% url 'index' %}"><span class="logo__accent">QAZ</span><span
+                            class="logo__text">NEWS</span></a>
+                </div>
+                <div class="header__user-actions">
+                    {% if request.user.is_authenticated %}
+                    {% if request.user.is_staff %}
+                    <a href="{% url 'post-create' %}" class="btn btn--accent btn--sm">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" style="vertical-align: -2px; margin-right: 4px;">
+                            <line x1="12" y1="5" x2="12" y2="19" />
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                        </svg>
+                        Написать
+                    </a>
+                    {% endif %}
+                    {% if request.user.is_superuser %}
+                    <a href="/qaznews-hidden-admin/" class="btn btn--ghost btn--sm" target="_blank">⚙️ Админ</a>
+                    {% endif %}
+                    <span class="user-greeting">{{ request.user.username }}</span>
+                    <form action="{% url 'logout' %}" method="post" style="display:inline; margin:0;">
+                        {% csrf_token %}
+                        <button type="submit" class="btn btn--ghost btn--sm">Выйти</button>
+                    </form>
+                    {% else %}
+                    <a href="{% url 'register' %}?next={{ request.path }}"
+                        class="btn btn--ghost btn--sm">Регистрация</a>
+                    <a href="{% url 'login' %}?next={{ request.path }}" class="btn btn--accent btn--sm">Вход</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        <!-- Bottom bar: navigation -->
+        <div class="header-nav">
+            <div class="header-nav__inner">
+                <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')"
+                    aria-label="Меню">☰</button>
+                <nav class="nav-links">
+                    <a href="{% url 'all-news' %}">Все новости</a>
+                    {% for cat in nav_categories %}
+                    <a href="{% url 'news-by-category' cat.slug %}">{{ cat.name }}</a>
+                    {% endfor %}
+                    <a href="{% url 'search' %}">Поиск</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Toast Notifications -->
+    {% if messages %}
+    <div class="toast-container" id="toastContainer">
+        {% for message in messages %}
+        <div class="toast toast--{{ message.tags }}" onclick="this.remove()">
+            <span class="toast__icon">
+                {% if message.tags == 'success' %}✓{% elif message.tags == 'error' %}✕{% elif message.tags == 'warning'
+                %}⚠{% else %}ℹ{% endif %}
+            </span>
+            <span class="toast__text">{{ message }}</span>
+        </div>
+        {% endfor %}
+    </div>
+    <script>
+        setTimeout(function () {
+            var container = document.getElementById('toastContainer');
+            if (container) {
+                container.classList.add('toast-container--fade-out');
+                setTimeout(function () { container.remove(); }, 500);
+            }
+        }, 4000);
+    </script>
+    {% endif %}
+
+    <div class="container {% block layout_class %}{% endblock %}">
+        <!-- Main Content Area -->
+        <main class="main-content">
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        {% block sidebar %}
+        <!-- Sidebar for Advertisements -->
+        <aside class="sidebar">
+            <h3 class="section-title sidebar__title">Реклама</h3>
+            {% for ad in random_ads %}
+            <a href="{{ ad.link }}" target="_blank" class="ad-card">
+                <div class="ad-img-wrapper">
+                    {% if ad.image %}
+                    <img src="{{ ad.image.url }}" alt="{{ ad.title }}">
+                    {% else %}
+                    <img src="https://picsum.photos/300/200?random={{ forloop.counter }}6" alt="{{ ad.title }}">
+                    {% endif %}
+                </div>
+                <p>{{ ad.title }}</p>
+            </a>
+            {% empty %}
+            <p class="sidebar__empty">Здесь могла бы быть ваша реклама.</p>
+            {% endfor %}
+        </aside>
+        {% endblock %}
+    </div>
+
+    <footer>
+        &copy; 2026 QAZNEWS. Все права защищены.
+    </footer>
+
+</body>
+
+</html>

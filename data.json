@@ -1,0 +1,902 @@
+[
+{
+    "model": "auth.permission",
+    "pk": 1,
+    "fields": {
+        "name": "Can add log entry",
+        "content_type": 1,
+        "codename": "add_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 2,
+    "fields": {
+        "name": "Can change log entry",
+        "content_type": 1,
+        "codename": "change_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 3,
+    "fields": {
+        "name": "Can delete log entry",
+        "content_type": 1,
+        "codename": "delete_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 4,
+    "fields": {
+        "name": "Can view log entry",
+        "content_type": 1,
+        "codename": "view_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 5,
+    "fields": {
+        "name": "Can add permission",
+        "content_type": 3,
+        "codename": "add_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 6,
+    "fields": {
+        "name": "Can change permission",
+        "content_type": 3,
+        "codename": "change_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 7,
+    "fields": {
+        "name": "Can delete permission",
+        "content_type": 3,
+        "codename": "delete_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 8,
+    "fields": {
+        "name": "Can view permission",
+        "content_type": 3,
+        "codename": "view_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 9,
+    "fields": {
+        "name": "Can add group",
+        "content_type": 2,
+        "codename": "add_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 10,
+    "fields": {
+        "name": "Can change group",
+        "content_type": 2,
+        "codename": "change_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 11,
+    "fields": {
+        "name": "Can delete group",
+        "content_type": 2,
+        "codename": "delete_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 12,
+    "fields": {
+        "name": "Can view group",
+        "content_type": 2,
+        "codename": "view_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 13,
+    "fields": {
+        "name": "Can add user",
+        "content_type": 4,
+        "codename": "add_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 14,
+    "fields": {
+        "name": "Can change user",
+        "content_type": 4,
+        "codename": "change_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 15,
+    "fields": {
+        "name": "Can delete user",
+        "content_type": 4,
+        "codename": "delete_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 16,
+    "fields": {
+        "name": "Can view user",
+        "content_type": 4,
+        "codename": "view_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 17,
+    "fields": {
+        "name": "Can add content type",
+        "content_type": 5,
+        "codename": "add_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 18,
+    "fields": {
+        "name": "Can change content type",
+        "content_type": 5,
+        "codename": "change_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 19,
+    "fields": {
+        "name": "Can delete content type",
+        "content_type": 5,
+        "codename": "delete_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 20,
+    "fields": {
+        "name": "Can view content type",
+        "content_type": 5,
+        "codename": "view_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 21,
+    "fields": {
+        "name": "Can add session",
+        "content_type": 6,
+        "codename": "add_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 22,
+    "fields": {
+        "name": "Can change session",
+        "content_type": 6,
+        "codename": "change_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 23,
+    "fields": {
+        "name": "Can delete session",
+        "content_type": 6,
+        "codename": "delete_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 24,
+    "fields": {
+        "name": "Can view session",
+        "content_type": 6,
+        "codename": "view_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 25,
+    "fields": {
+        "name": "Can add Реклама",
+        "content_type": 7,
+        "codename": "add_advertisement"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 26,
+    "fields": {
+        "name": "Can change Реклама",
+        "content_type": 7,
+        "codename": "change_advertisement"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 27,
+    "fields": {
+        "name": "Can delete Реклама",
+        "content_type": 7,
+        "codename": "delete_advertisement"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 28,
+    "fields": {
+        "name": "Can view Реклама",
+        "content_type": 7,
+        "codename": "view_advertisement"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 29,
+    "fields": {
+        "name": "Can add Категория",
+        "content_type": 8,
+        "codename": "add_category"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 30,
+    "fields": {
+        "name": "Can change Категория",
+        "content_type": 8,
+        "codename": "change_category"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 31,
+    "fields": {
+        "name": "Can delete Категория",
+        "content_type": 8,
+        "codename": "delete_category"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 32,
+    "fields": {
+        "name": "Can view Категория",
+        "content_type": 8,
+        "codename": "view_category"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 33,
+    "fields": {
+        "name": "Can add Пост",
+        "content_type": 10,
+        "codename": "add_post"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 34,
+    "fields": {
+        "name": "Can change Пост",
+        "content_type": 10,
+        "codename": "change_post"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 35,
+    "fields": {
+        "name": "Can delete Пост",
+        "content_type": 10,
+        "codename": "delete_post"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 36,
+    "fields": {
+        "name": "Can view Пост",
+        "content_type": 10,
+        "codename": "view_post"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 37,
+    "fields": {
+        "name": "Can add Комментарий",
+        "content_type": 9,
+        "codename": "add_comment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 38,
+    "fields": {
+        "name": "Can change Комментарий",
+        "content_type": 9,
+        "codename": "change_comment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 39,
+    "fields": {
+        "name": "Can delete Комментарий",
+        "content_type": 9,
+        "codename": "delete_comment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 40,
+    "fields": {
+        "name": "Can view Комментарий",
+        "content_type": 9,
+        "codename": "view_comment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 41,
+    "fields": {
+        "name": "Can add access attempt",
+        "content_type": 11,
+        "codename": "add_accessattempt"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 42,
+    "fields": {
+        "name": "Can change access attempt",
+        "content_type": 11,
+        "codename": "change_accessattempt"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 43,
+    "fields": {
+        "name": "Can delete access attempt",
+        "content_type": 11,
+        "codename": "delete_accessattempt"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 44,
+    "fields": {
+        "name": "Can view access attempt",
+        "content_type": 11,
+        "codename": "view_accessattempt"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 45,
+    "fields": {
+        "name": "Can add access log",
+        "content_type": 14,
+        "codename": "add_accesslog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 46,
+    "fields": {
+        "name": "Can change access log",
+        "content_type": 14,
+        "codename": "change_accesslog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 47,
+    "fields": {
+        "name": "Can delete access log",
+        "content_type": 14,
+        "codename": "delete_accesslog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 48,
+    "fields": {
+        "name": "Can view access log",
+        "content_type": 14,
+        "codename": "view_accesslog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 49,
+    "fields": {
+        "name": "Can add access failure",
+        "content_type": 13,
+        "codename": "add_accessfailurelog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 50,
+    "fields": {
+        "name": "Can change access failure",
+        "content_type": 13,
+        "codename": "change_accessfailurelog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 51,
+    "fields": {
+        "name": "Can delete access failure",
+        "content_type": 13,
+        "codename": "delete_accessfailurelog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 52,
+    "fields": {
+        "name": "Can view access failure",
+        "content_type": 13,
+        "codename": "view_accessfailurelog"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 53,
+    "fields": {
+        "name": "Can add access attempt expiration",
+        "content_type": 12,
+        "codename": "add_accessattemptexpiration"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 54,
+    "fields": {
+        "name": "Can change access attempt expiration",
+        "content_type": 12,
+        "codename": "change_accessattemptexpiration"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 55,
+    "fields": {
+        "name": "Can delete access attempt expiration",
+        "content_type": 12,
+        "codename": "delete_accessattemptexpiration"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 56,
+    "fields": {
+        "name": "Can view access attempt expiration",
+        "content_type": 12,
+        "codename": "view_accessattemptexpiration"
+    }
+},
+{
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1200000$lysoZze1f0W4GfrCKOR2tU$cRWPmFI01O/G1dC6r09STmBQSgG5ec6MrS+rwWJxeQU=",
+        "last_login": "2026-02-27T19:40:51.062Z",
+        "is_superuser": true,
+        "username": "admin",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2026-02-27T19:37:29.796Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 1,
+    "fields": {
+        "app_label": "admin",
+        "model": "logentry"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 2,
+    "fields": {
+        "app_label": "auth",
+        "model": "group"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 3,
+    "fields": {
+        "app_label": "auth",
+        "model": "permission"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 4,
+    "fields": {
+        "app_label": "auth",
+        "model": "user"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 5,
+    "fields": {
+        "app_label": "contenttypes",
+        "model": "contenttype"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 6,
+    "fields": {
+        "app_label": "sessions",
+        "model": "session"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 7,
+    "fields": {
+        "app_label": "news",
+        "model": "advertisement"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 8,
+    "fields": {
+        "app_label": "news",
+        "model": "category"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 9,
+    "fields": {
+        "app_label": "news",
+        "model": "comment"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 10,
+    "fields": {
+        "app_label": "news",
+        "model": "post"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 11,
+    "fields": {
+        "app_label": "axes",
+        "model": "accessattempt"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 12,
+    "fields": {
+        "app_label": "axes",
+        "model": "accessattemptexpiration"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 13,
+    "fields": {
+        "app_label": "axes",
+        "model": "accessfailurelog"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 14,
+    "fields": {
+        "app_label": "axes",
+        "model": "accesslog"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 1,
+    "fields": {
+        "name": "Политика",
+        "slug": "politics"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 2,
+    "fields": {
+        "name": "Спорт",
+        "slug": "sport"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 3,
+    "fields": {
+        "name": "Бизнес",
+        "slug": "business"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 4,
+    "fields": {
+        "name": "Фильмы",
+        "slug": "movies"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 5,
+    "fields": {
+        "name": "Культура",
+        "slug": "culture"
+    }
+},
+{
+    "model": "news.category",
+    "pk": 6,
+    "fields": {
+        "name": "Технологии",
+        "slug": "tech"
+    }
+},
+{
+    "model": "news.post",
+    "pk": 1,
+    "fields": {
+        "title": "Казахстан укрепляет дипломатические связи с Европейским Союзом",
+        "content": "Президент Казахстана провёл ряд встреч с лидерами стран Европейского Союза в рамках саммита в Брюсселе. На повестке дня обсуждались вопросы торгово-экономического сотрудничества, зелёной энергетики и транспортных коридоров.\n\nСтороны подтвердили намерение углублять стратегическое партнёрство. Были подписаны меморандумы о взаимопонимании в области цифровой экономики, образования и научных исследований. Глава МИД Казахстана отметил, что ЕС является одним из ключевых партнёров страны.\n\nПо итогам саммита принята совместная дорожная карта на 2026–2030 годы, предусматривающая развитие транспортного коридора «Средний коридор», а также совместные проекты в области возобновляемой энергетики.",
+        "image": "",
+        "category": 1,
+        "created_at": "2026-02-28T16:24:19.751Z",
+        "views": 90
+    }
+},
+{
+    "model": "news.post",
+    "pk": 2,
+    "fields": {
+        "title": "Новый закон о цифровизации государственных услуг принят в Мажилисе",
+        "content": "Мажилис Парламента Казахстана одобрил законопроект «О цифровизации государственных услуг», который направлен на полный переход к электронному документообороту к 2028 году.\n\nСогласно новому закону, все государственные услуги будут доступны через единый портал eGov и мобильное приложение. Также планируется внедрение системы цифровой идентификации граждан на основе биометрических данных.\n\nЭксперты положительно оценивают инициативу, отмечая, что это значительно сократит бюрократические процедуры и время ожидания для граждан. Ожидается, что закон вступит в силу с 1 июля 2026 года.",
+        "image": "",
+        "category": 1,
+        "created_at": "2026-02-28T16:24:19.756Z",
+        "views": 532
+    }
+},
+{
+    "model": "news.post",
+    "pk": 3,
+    "fields": {
+        "title": "Сборная Казахстана по боксу завоевала 3 золотые медали на чемпионате Азии",
+        "content": "Казахстанские боксёры одержали блестящую победу на чемпионате Азии по боксу, который прошёл в Ташкенте. Сборная завоевала 3 золотые, 2 серебряные и 1 бронзовую медаль.\n\nОсобенно отличились спортсмены в весовых категориях 63 кг, 75 кг и 91 кг. Главный тренер сборной выразил гордость за команду и отметил высокий уровень подготовки спортсменов.\n\nПобедители чемпионата получат дополнительные лицензии для участия в Олимпийских играх 2028 года в Лос-Анджелесе. Для Казахстана это важный шаг в подготовке к главному спортивному событию четырёхлетия.",
+        "image": "",
+        "category": 2,
+        "created_at": "2026-02-28T16:24:19.761Z",
+        "views": 76
+    }
+},
+{
+    "model": "news.post",
+    "pk": 4,
+    "fields": {
+        "title": "Новый национальный стадион в Астане откроется в 2027 году",
+        "content": "Строительство нового Национального стадиона в Астане идёт по графику. Вместимость арены составит 45 000 зрителей, что сделает её крупнейшим спортивным сооружением в Центральной Азии.\n\nСтадион будет оснащён раздвижной крышей, системой подогрева поля и современной инфраструктурой для болельщиков. На территории комплекса также разместятся тренировочные площадки, спортивный музей и фан-зона.\n\nОткрытие запланировано на осень 2027 года. Первым мероприятием станет товарищеский матч сборной Казахстана по футболу. Общая стоимость проекта оценивается в 120 миллиардов тенге.",
+        "image": "",
+        "category": 2,
+        "created_at": "2026-02-28T16:24:19.767Z",
+        "views": 728
+    }
+},
+{
+    "model": "news.post",
+    "pk": 5,
+    "fields": {
+        "title": "Казахстанские стартапы привлекли $50 млн инвестиций в первом квартале",
+        "content": "По данным Astana Hub, казахстанские IT-стартапы привлекли более $50 миллионов иностранных инвестиций в первом квартале 2026 года. Это на 40% больше, чем за аналогичный период прошлого года.\n\nНаибольший интерес у инвесторов вызвали проекты в сферах финтеха, EdTech и искусственного интеллекта. Три казахстанских стартапа вошли в топ-10 самых перспективных компаний Центральной Азии по версии Forbes.\n\nЭксперты связывают рост инвестиций с улучшением бизнес-климата, налоговыми льготами для IT-компаний и развитием инфраструктуры технопарков.",
+        "image": "",
+        "category": 3,
+        "created_at": "2026-02-28T16:24:19.775Z",
+        "views": 605
+    }
+},
+{
+    "model": "news.post",
+    "pk": 6,
+    "fields": {
+        "title": "Тенге укрепился на фоне роста мировых цен на нефть",
+        "content": "Казахстанский тенге продемонстрировал укрепление к доллару США на фоне роста мировых цен на нефть марки Brent выше $85 за баррель. Курс доллара снизился до 455 тенге.\n\nЭксперты Национального банка отмечают, что стабилизации национальной валюты также способствовали рост экспорта урана и увеличение золотовалютных резервов страны до рекордных $38 миллиардов.\n\nАналитики прогнозируют, что тенге сохранит стабильность до конца года при условии, что цены на нефть останутся выше $80 за баррель. Инфляция в стране замедлилась до 6,8% в годовом выражении.",
+        "image": "",
+        "category": 3,
+        "created_at": "2026-02-28T16:24:19.782Z",
+        "views": 50
+    }
+},
+{
+    "model": "news.post",
+    "pk": 7,
+    "fields": {
+        "title": "Казахстанский фильм «Степные ветры» номинирован на престижную кинопремию",
+        "content": "Художественный фильм «Степные ветры» режиссёра Ерлана Нурмухамбетова получил номинацию на международную кинопремию в категории «Лучший иностранный фильм».\n\nКартина рассказывает о жизни казахской семьи в послевоенные годы и уже была отмечена призами на кинофестивалях в Каннах, Торонто и Берлине. Критики отмечают невероятную операторскую работу и глубокую игру актёров.\n\nРежиссёр посвятил фильм своему деду и выразил надежду, что картина поможет миру лучше узнать культуру и историю Казахстана. Премьера в казахстанских кинотеатрах запланирована на март 2026 года.",
+        "image": "",
+        "category": 4,
+        "created_at": "2026-02-28T16:24:19.790Z",
+        "views": 495
+    }
+},
+{
+    "model": "news.post",
+    "pk": 8,
+    "fields": {
+        "title": "Кинофестиваль «Eurasia» объявил программу 2026 года",
+        "content": "Международный кинофестиваль «Eurasia», который пройдёт в Алматы с 15 по 22 мая 2026 года, объявил свою программу. В этом году в конкурсной программе представлены 28 фильмов из 19 стран мира.\n\nПредседателем жюри основного конкурса станет известный корейский режиссёр Пон Джун-хо. В программе также запланированы мастер-классы, ретроспективы классиков казахского кино и специальные показы.\n\nОрганизаторы ожидают более 50 000 посетителей. Впервые фестиваль будет транслировать фильмы в формате IMAX на открытой площадке в горах Алатау.",
+        "image": "",
+        "category": 4,
+        "created_at": "2026-02-28T16:24:19.797Z",
+        "views": 291
+    }
+},
+{
+    "model": "news.post",
+    "pk": 9,
+    "fields": {
+        "title": "Выставка современного искусства «Новая волна» открылась в Алматы",
+        "content": "В Государственном музее искусств имени Кастеева открылась масштабная выставка «Новая волна», объединившая работы 42 казахстанских художников нового поколения.\n\nЭкспозиция включает живопись, скульптуру, инсталляции и цифровое искусство. Центральным экспонатом стала интерактивная инсталляция «Великая степь», воссоздающая ландшафты Казахстана с помощью проекций и звуков природы.\n\nКуратор выставки отметила, что молодые художники успешно сочетают традиционные казахские мотивы с современными технологиями. Выставка продлится до конца апреля 2026 года.",
+        "image": "",
+        "category": 5,
+        "created_at": "2026-02-28T16:24:19.803Z",
+        "views": 147
+    }
+},
+{
+    "model": "news.post",
+    "pk": 10,
+    "fields": {
+        "title": "Домбра включена в репрезентативный список нематериального наследия ЮНЕСКО",
+        "content": "Комитет ЮНЕСКО по нематериальному культурному наследию единогласно включил искусство игры на домбре в репрезентативный список нематериального культурного наследия человечества.\n\nЭто решение стало результатом многолетней работы казахстанской делегации. Домбра — двуструнный щипковый музыкальный инструмент, являющийся символом казахской культуры и национальной идентичности.\n\nВ честь этого события в Астане прошёл грандиозный концерт, в котором одновременно приняли участие более 5 000 домбристов из всех регионов Казахстана. Это мероприятие также претендует на попадание в Книгу рекордов Гиннесса.",
+        "image": "",
+        "category": 5,
+        "created_at": "2026-02-28T16:24:19.810Z",
+        "views": 543
+    }
+},
+{
+    "model": "news.post",
+    "pk": 11,
+    "fields": {
+        "title": "Казахстан запускает программу развития искусственного интеллекта",
+        "content": "Правительство Казахстана утвердило национальную программу развития искусственного интеллекта на 2026–2030 годы с бюджетом 150 миллиардов тенге.\n\nПрограмма предусматривает создание трёх IT-кластеров в Астане, Алматы и Шымкенте, подготовку 10 000 специалистов в области AI и внедрение технологий ИИ в государственное управление, здравоохранение и образование.\n\nМинистерство цифрового развития планирует привлечь международных экспертов и партнёров из Кремниевой долины, Сингапура и Южной Кореи. Первые пилотные проекты будут запущены уже во втором полугодии 2026 года.",
+        "image": "",
+        "category": 6,
+        "created_at": "2026-02-28T16:24:19.815Z",
+        "views": 612
+    }
+},
+{
+    "model": "news.post",
+    "pk": 12,
+    "fields": {
+        "title": "Astana Hub признан лучшим IT-хабом Центральной Азии",
+        "content": "Международный технопарк IT-стартапов Astana Hub получил признание как лучший IT-хаб в Центральной Азии по версии рейтинга Global Startup Ecosystem Report 2026.\n\nНа сегодняшний день в Astana Hub зарегистрировано более 1 500 компаний из 25 стран мира. Общий объём экспорта IT-услуг резидентов хаба превысил $500 миллионов.\n\nДиректор Astana Hub отметил, что ключевыми факторами успеха стали налоговые льготы (0% CIT, 0% НДС), упрощённый визовый режим для иностранных специалистов и развитая экосистема поддержки стартапов. В планах на 2027 год — запуск акселерационной программы совместно с Y Combinator.",
+        "image": "",
+        "category": 6,
+        "created_at": "2026-02-28T16:24:19.822Z",
+        "views": 246
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 1,
+    "fields": {
+        "title": "Kaspi.kz — Всё в одном приложении",
+        "image": "",
+        "link": "https://kaspi.kz",
+        "is_active": true
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 2,
+    "fields": {
+        "title": "Air Astana — Летайте с комфортом",
+        "image": "",
+        "link": "https://airastana.com",
+        "is_active": true
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 3,
+    "fields": {
+        "title": "Колёса — Купить авто онлайн",
+        "image": "",
+        "link": "https://kolesa.kz",
+        "is_active": true
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 4,
+    "fields": {
+        "title": "Beeline — Безлимитный интернет",
+        "image": "",
+        "link": "https://beeline.kz",
+        "is_active": true
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 5,
+    "fields": {
+        "title": "Technodom — Лучшие цены на технику",
+        "image": "",
+        "link": "https://technodom.kz",
+        "is_active": true
+    }
+},
+{
+    "model": "news.advertisement",
+    "pk": 6,
+    "fields": {
+        "title": "Halyk Bank — Надёжный банк Казахстана",
+        "image": "",
+        "link": "https://halykbank.kz",
+        "is_active": true
+    }
+},
+{
+    "model": "axes.accesslog",
+    "pk": 1,
+    "fields": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+        "ip_address": "127.0.0.1",
+        "username": "admin",
+        "http_accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "path_info": "/qaznews-hidden-admin/login/",
+        "attempt_time": "2026-02-27T19:40:51.052Z",
+        "logout_time": "2026-02-27T19:43:18.403Z",
+        "session_hash": "5036b48120555b9a10ddcf38894b46c42c9b040f5df96dbd39be9988f8f72b8a"
+    }
+}
+]

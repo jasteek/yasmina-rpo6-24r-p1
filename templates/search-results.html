@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}Результаты поиска: {{ query }} - QAZNEWS{% endblock %}
+
+{% block content %}
+<section>
+    <div class="search-results-header">
+        <h2 class="section-title">Результаты по запросу: "{{ query }}"</h2>
+        <a href="{% url 'search' %}" class="btn btn--primary">Новый поиск</a>
+    </div>
+
+    <div class="post-grid post-grid--single-col">
+        {% for post in results %}
+        {% include 'partials/_post_card.html' with post=post %}
+        {% empty %}
+        <div class="empty-state">
+            <div class="empty-state__icon">🔍</div>
+            <h3 class="empty-state__title">Ничего не найдено</h3>
+            <p class="empty-state__text">По запросу «{{ query }}» ничего не найдено. Попробуйте изменить запрос или
+                перейдите к популярным материалам.</p>
+            <div class="empty-state__actions">
+                <a href="{% url 'search' %}" class="btn btn--primary">Попробовать снова</a>
+                <a href="{% url 'index' %}" class="btn btn--ghost">На главную</a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

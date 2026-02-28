@@ -1,0 +1,18 @@
+{% load static %}
+<a href="{% url 'read-news' post.pk %}" class="post-card post-card--horizontal">
+    <div class="post-card__image">
+        {% if post.image %}
+        <img src="{{ post.image.url }}" alt="{{ post.title }}">
+        {% else %}
+        <img src="{% static 'no-image.svg' %}" alt="Нет изображения">
+        {% endif %}
+    </div>
+    <div class="post-content">
+        <h3 class="post-title">{{ post.title }}</h3>
+        <p class="post-excerpt">{{ post.content|striptags|truncatechars:180 }}</p>
+        <div class="post-meta">
+            <span class="post-meta__category">{{ post.category.name }}</span>
+            <span>⏳ {{ post.created_at|date:"d M, H:i" }} | 👁 {{ post.views }}</span>
+        </div>
+    </div>
+</a>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e9ecef"/>
+  <rect x="300" y="180" width="200" height="140" rx="10" fill="#adb5bd"/>
+  <circle cx="340" cy="215" r="18" fill="#dee2e6"/>
+  <polygon points="290,300 380,230 430,270 480,220 510,300" fill="#ced4da"/>
+  <text x="400" y="370" font-family="Arial,sans-serif" font-size="18" fill="#6c757d" text-anchor="middle">Нет изображения</text>
+</svg>

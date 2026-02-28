@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ category.name }} - QAZNEWS{% endblock %}
+
+{% block content %}
+<section>
+    <h2 class="section-title">Категория: {{ category.name }}</h2>
+    <div class="post-grid post-grid--single-col">
+        {% for post in posts %}
+        {% include 'partials/_post_card.html' with post=post %}
+        {% empty %}
+        <div class="empty-state">
+            <div class="empty-state__icon">📰</div>
+            <h3 class="empty-state__title">В этой категории пока нет новостей</h3>
+            <p class="empty-state__text">Мы работаем над тем, чтобы наполнить раздел «{{ category.name }}» интересными
+                материалами. Загляните позже!</p>
+            <div class="empty-state__actions">
+                <a href="{% url 'all-news' %}" class="btn btn--primary">Все новости</a>
+                <a href="{% url 'index' %}" class="btn btn--ghost">На главную</a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    {% if posts.has_other_pages %}
+    <div class="pagination">
+        {% if posts.has_previous %}
+        <a href="?page={{ posts.previous_page_number }}" class="page-link">&laquo;</a>
+        {% endif %}
+
+        {% for num in posts.paginator.page_range %}
+        {% if posts.number == num %}
+        <span class="page-link active">{{ num }}</span>
+        {% else %}
+        <a href="?page={{ num }}" class="page-link">{{ num }}</a>
+        {% endif %}
+        {% endfor %}
+
+        {% if posts.has_next %}
+        <a href="?page={{ posts.next_page_number }}" class="page-link">&raquo;</a>
+        {% endif %}
+    </div>
+    {% endif %}
+
+</section>
+{% endblock %}

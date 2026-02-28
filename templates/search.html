@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Поиск - QAZNEWS{% endblock %}
+
+{% block content %}
+<section style="min-height: 50vh; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+    <h1 class="article-title" style="text-align: center;">Поиск по новостям</h1>
+    <form action="{% url 'search' %}" method="GET" class="search-form" style="width: 100%;">
+        <input type="text" name="q" class="search-input" placeholder="Введите ключевое слово..." required>
+        <button type="submit" class="search-btn">Найти</button>
+    </form>
+</section>
+{% endblock %}

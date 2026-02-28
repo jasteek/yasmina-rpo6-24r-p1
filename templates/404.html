@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Страница не найдена - QAZNEWS{% endblock %}
+
+{% block layout_class %}container-single{% endblock %}
+{% block sidebar %}{% endblock %}
+
+{% block content %}
+<div class="error-page">
+    <div class="error-page__code">404</div>
+    <p class="error-page__message">Страница не найдена</p>
+    <p class="text-muted">Запрашиваемая страница не существует или была удалена.</p>
+    <a href="{% url 'index' %}" class="btn btn--primary" style="margin-top: 2rem;">На главную</a>
+</div>
+{% endblock %}
